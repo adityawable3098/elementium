@@ -1,0 +1,66 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.35);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .3s;
+    z-index: 998;
+}
+
+.overlay.show{
+    opacity:1;
+    visibility:visible;
+}
+
+.sidebar{
+    position:fixed;
+
+    top:0;
+    right:-320px;
+
+    width:320px;
+    height:100vh;
+
+    background:#fff;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+
+    transition:right .4s ease;
+
+    z-index:999;
+
+    box-shadow:-5px 0 15px rgba(0,0,0,.15);
+}
+
+.sidebar.active{
+    right:0;
+}
+
+.close-btn{
+    border:none;
+    background:none;
+    cursor:pointer;
+
+    align-self:flex-end;
+}
+
+.sidebar-links{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    margin-top:30px;
+}
+
+.sidebar-links a{
+    text-decoration:none;
+    color:#111;
+    font-size:22px;
+    font-weight:500;
+}

@@ -1,0 +1,127 @@
+.customer{
+    position: relative;
+    max-width: 1400px;
+    margin:  auto;
+    padding: 0 20px;
+    min-height: 620px;
+padding-bottom: 40px;
+}
+
+/* Heading */
+
+.customer-heading{
+    text-align:center;
+}
+
+.customer-heading h2{
+    font-size:64px;
+    line-height:1.1;
+    font-weight:500;
+}
+
+.green{
+    background:#DDF6CF;
+    padding:4px 16px;
+    border-radius:18px;
+}
+
+.underline{
+    border-bottom:4px solid #F3C742;
+}
+
+/* Card */
+
+.testimonial{
+    width:680px;
+    margin:70px auto 0;
+
+    background:#EEF8E9;
+
+    border-radius:35px;
+
+    padding:70px 80px;
+
+    position:relative;
+
+    text-align:center;
+}
+
+.testimonial p{
+    color:#444;
+    font-size:18px;
+    line-height:2;
+}
+
+.quote-left{
+    position:absolute;
+    top:30px;
+    left:30px;
+    color:#d0d0d0;
+}
+
+.quote-right{
+    position:absolute;
+    right:30px;
+    bottom:30px;
+    color:#d0d0d0;
+    transform:rotate(180deg);
+}
+
+/* Images */
+
+.customer img{
+    position:absolute;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* Top */
+
+.c1{
+    width:70px;
+    left:0px;
+    top:200px;
+}
+
+.c2{
+    width:95px;
+    left:60px;
+    top:40px;
+}
+
+.c4{
+    width:55px;
+    right:170px;
+    top:100px;
+}
+
+.c5{
+    width:110px;
+    right:10px;
+    top:30px;
+}
+
+/* Bottom */
+.c3{
+    width:85px;
+    left:0px;
+    top:400px;
+}
+
+.c7{
+    width:125px;
+    left:110px;
+    top:270px;
+}
+
+.c6{
+    width:70px;
+    right:140px;
+    top:200px;
+}
+
+.main-customer{
+    right: 0;
+    top:300px;
+    /* left:100; */
+}

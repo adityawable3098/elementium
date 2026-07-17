@@ -1,0 +1,79 @@
+.offer{
+    max-width:1600px;
+    margin:170px auto;
+    padding:0 20px;
+}
+
+.offer-heading{
+    margin-bottom:60px;
+}
+
+.offer-heading h2{
+    font-size:72px;
+    line-height:1;
+    font-weight:500;
+}
+
+.offer-heading span{
+    background:#DDF6CF;
+    padding:2px 14px;
+    border-radius:20px;
+}
+
+.underline{
+    background:none !important;
+    border-bottom:5px solid #F2D66A;
+    padding-bottom:0;
+}
+
+.offer-list{
+    width:100%;
+    border-top:1px solid #ddd;
+}
+
+.offer-item{
+    display:grid;
+    grid-template-columns:220px 1fr 40px;
+
+    align-items:center;
+
+    padding:35px 0;
+
+    border-bottom:1px solid #ddd;
+
+    column-gap:40px;
+}
+
+.offer-left{
+    font-size:14px;
+    color:#666;
+    line-height:1.6;
+}
+
+.offer-center{
+    font-size:46px;
+    font-weight:400;
+    z-index: 10;
+}
+
+.offer-item svg{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.offer-item:hover svg{
+    transform:translateX(8px);
+}
+.offer{
+    position: relative;
+}
+
+.offer-sticker{
+    position: absolute;
+    width: 90px;
+
+    left: 650px;
+    bottom: 20px;
+
+    z-index: 5;
+}

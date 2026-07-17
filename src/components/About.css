@@ -1,0 +1,117 @@
+.about{
+    max-width:1200px;
+    margin:140px auto;
+    padding:0 20px;
+
+    position:relative;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 56px;
+    line-height: 1.1;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.about-text span {
+    background: #DDF6CF;
+    padding: 2px 12px;
+    border-radius: 18px;
+}
+
+.about-text p {
+    max-width: 380px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.about-text a {
+    text-decoration: none;
+    color: #000;
+    border-bottom: 2px solid #000;
+    padding-bottom: 4px;
+}
+
+/* Image Section */
+
+.about-image {
+    position: relative;
+    width: 560px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Meeting Image */
+
+.meeting {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+}
+
+/* Red Polygon */
+
+.triangle {
+    position: absolute;
+    width: 274px;
+    height: 267px;
+
+    right: -75px;
+    top: 10px;
+
+    transform: rotate(1deg);
+
+    z-index: 1;
+}
+
+/* Read More */
+
+.read-more {
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+    margin-top: 30px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 4px;
+}
+
+/* Pink Glow */
+
+.about-blur {
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    transform: translateX(-50%);
+    width: 260px;
+    height: 260px;
+    background: radial-gradient(circle, #ffb4b4, #ffd9d9, #ffffff);
+    filter: blur(70px);
+    z-index: -5;
+}
+
+/* Red Line */
+
+.about-line {
+    position: absolute;
+    width: 760px;
+    left: 300px;
+    top: 500px;
+    z-index: -1;
+     transform: rotate(-5deg);
+}

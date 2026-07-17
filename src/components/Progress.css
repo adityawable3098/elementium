@@ -1,0 +1,117 @@
+.progress {
+    position: relative;
+    max-width: 1200px;
+    margin: 140px auto;
+    padding: 0 20px;
+}
+
+.progress-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+/* =========================
+   Left Image
+========================= */
+
+.progress-image {
+    flex: 1;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.work-image {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================
+   Triangles
+========================= */
+
+.progress-triangle {
+    position: absolute;
+    width: 270px;
+    height: 260px;
+    z-index: 1;
+}
+
+/* Top Left Triangle */
+
+.progress-triangle-top {
+    bottom: 300px;
+    left: -30px;
+ z-index: 1;
+    /* transform: rotate(-18deg); */
+}
+
+/* Bottom Right Triangle */
+
+.progress-triangle-bottom {
+    right: -40px;
+    top: 300px;
+    z-index: 3;
+    /* transform: rotate(180deg); */
+}
+
+/* =========================
+   Right Text
+========================= */
+
+.progress-text {
+    flex: 1;
+}
+
+.progress-text h2 {
+    font-size: 56px;
+    line-height: 1.1;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.progress-text span {
+    background: #DDF6CF;
+    padding: 2px 12px;
+    border-radius: 18px;
+}
+
+.progress-text p {
+    max-width: 420px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.progress-text a {
+    text-decoration: none;
+    color: #000;
+    border-bottom: 2px solid #000;
+    padding-bottom: 4px;
+}
+
+/* =========================
+   Curved Line
+========================= */
+
+.progress-line {
+    position: absolute;
+
+    width: 760px;
+
+    left: 600px;
+    top: 210px;
+
+    transform: rotate(-2deg);
+
+    z-index: -1;
+}
