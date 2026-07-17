@@ -1,0 +1,61 @@
+/* Responsive.css */
+
+/* Desktop */
+@media (min-width:1024px){
+.menu-btn{display:none;}
+}
+
+/* Tablet */
+@media (max-width:1023px){
+.container{padding:0 24px;}
+.nav-links{display:none;}
+.menu-btn{display:flex;}
+.hero-title{font-size:54px;}
+.hero-description{width:90%;}
+.team-members{width:100%;max-width:760px;height:180px;transform:scale(.85);transform-origin:center;}
+.about-content,.progress-content{flex-direction:column;text-align:center;gap:50px;}
+.about-text p,.progress-text p{max-width:100%;margin:auto;}
+.about-image,.progress-image{width:100%;}
+.meeting,.work-image{width:420px;height:420px;}
+.triangle{width:220px;height:220px;right:20px;}
+.progress-triangle{width:220px;height:220px;}
+.progress-line,.about-line{display:none;}
+.offer-heading h2{font-size:56px;}
+.offer-item{grid-template-columns:1fr;gap:20px;text-align:center;}
+.offer-center{font-size:34px;}
+.offer-sticker{width:70px;left:50%;transform:translateX(-50%);bottom:15px;}
+.customer-heading h2{font-size:48px;}
+.testimonial{width:90%;padding:50px 40px;}
+.c1,.c2,.c3,.c4,.c5,.c6,.c7,.main-customer{transform:scale(.8);}
+.newsletter h2{font-size:54px;}
+.footer-links{grid-template-columns:repeat(2,1fr);gap:40px;}
+.footer-shape{width:120px;}
+}
+
+/* Mobile */
+@media (max-width:767px){
+.container{padding:0 18px;}
+.logo{font-size:24px;}
+.hero{padding-top:20px;}
+.hero-title{font-size:38px;line-height:1.2;}
+.hero-description{width:100%;font-size:15px;}
+.team-members{width:100%;height:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;justify-items:center;position:static;margin-top:40px;}
+.member,.member1,.member2,.member3,.member4,.member5,.member6,.member7,.member8{position:static;width:70px;height:70px;}
+.about,.progress,.offer,.customer,.footer{margin:80px auto;}
+.about-text h2,.progress-text h2,.offer-heading h2,.customer-heading h2,.newsletter h2{font-size:34px;}
+.meeting,.work-image{width:280px;height:280px;}
+.triangle,.progress-triangle{width:150px;height:150px;}
+.offer-item{padding:24px 0;}
+.offer-center{font-size:24px;}
+.offer-left{font-size:13px;}
+.offer-sticker{display:none;}
+.testimonial{width:100%;padding:30px 20px;border-radius:20px;}
+.testimonial p{font-size:15px;line-height:1.8;}
+.quote-left,.quote-right{display:none;}
+.c1,.c2,.c3,.c4,.c5,.c6,.c7,.main-customer{display:none;}
+.footer{min-height:auto;padding:60px 20px;}
+.footer hr{margin:50px 0;}
+.footer-links{grid-template-columns:1fr;text-align:center;gap:28px;}
+.footer-line-left,.footer-line-right,.footer-shape{display:none;}
+.newsletter button{width:100%;max-width:280px;}
+}
