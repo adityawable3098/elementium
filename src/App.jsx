@@ -6,7 +6,7 @@ import Progress from "./components/Progress.jsx";
 import Offer from "./components/Offer";
 import Customer from "./components/Customer";
 import Footer from "./components/Footer.jsx";
-
+import "./Responsive.css";
 function App() {
  
 
